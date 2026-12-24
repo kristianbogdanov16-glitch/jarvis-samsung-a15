@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Jarvis" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">#29CFFF</item>
+        <item name="colorPrimaryVariant">#096A95</item>
+        <item name="colorOnPrimary">#020712</item>
+        <item name="android:statusBarColor">#020712</item>
+        <item name="android:navigationBarColor">#020712</item>
+    </style>
+</resources>
